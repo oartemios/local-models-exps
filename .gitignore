@@ -1,0 +1,22 @@
+# Веса моделей (GB) — качаются с HuggingFace, см. README
+models/
+
+# Бинарники форка PrismML (94 MB) — releases PrismML, см. README
+prism/
+
+# Аудио TTS-бенча: клоны личных голосов — не публиковать
+scripts/tts_outputs/
+
+# Черновые smoke-замеры (перезаписаны полными)
+scripts/tts_smoke_results.json
+
+# Кэш и служебное
+__pycache__/
+*.pyc
+.DS_Store
+.opencode/
+# Прогон-логи (числа — в *_results.json)
+*.log
+
+# Личная утилита чистки диска (ссылки на приватные проекты)
+scripts/cleanup.sh

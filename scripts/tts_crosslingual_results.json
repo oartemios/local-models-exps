@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "profile": "af1ad9fd99d14725bf60ba9c15e27676",
+    "lang": "English",
+    "fixture_chars": 1635
+  },
+  "runs": [
+    {
+      "mode": "clone",
+      "chunking": "c3",
+      "fragments": [
+        {
+          "chars": 324,
+          "wall_s": 34.737,
+          "audio_s": 20.72
+        },
+        {
+          "chars": 147,
+          "wall_s": 17.356,
+          "audio_s": 8.32
+        },
+        {
+          "chars": 377,
+          "wall_s": 28.584,
+          "audio_s": 20.56
+        },
+        {
+          "chars": 193,
+          "wall_s": 21.303,
+          "audio_s": 10.72
+        },
+        {
+          "chars": 178,
+          "wall_s": 19.309,
+          "audio_s": 10.0
+        },
+        {
+          "chars": 232,
+          "wall_s": 22.486,
+          "audio_s": 13.44
+        },
+        {
+          "chars": 178,
+          "wall_s": 17.538,
+          "audio_s": 9.28
+        }
+      ],
+      "load_s": 3.71,
+      "total_wall_s": 161.31,
+      "total_audio_s": 93.04,
+      "ok": true
+    },
+    {
+      "mode": "clone",
+      "chunking": "single",
+      "fragments": [
+        {
+          "chars": 1635,
+          "wall_s": 99.112,
+          "audio_s": 88.56
+        }
+      ],
+      "load_s": 2.52,
+      "total_wall_s": 99.11,
+      "total_audio_s": 88.56,
+      "ok": true
+    },
+    {
+      "mode": "spk",
+      "chunking": "c3",
+      "fragments": [
+        {
+          "chars": 324,
+          "wall_s": 17.966,
+          "audio_s": 18.56
+        },
+        {
+          "chars": 147,
+          "wall_s": 7.867,
+          "audio_s": 8.64
+        },
+        {
+          "chars": 377,
+          "wall_s": 20.75,
+          "audio_s": 20.72
+        },
+        {
+          "chars": 193,
+          "wall_s": 11.651,
+          "audio_s": 12.64
+        },
+        {
+          "chars": 178,
+          "wall_s": 10.954,
+          "audio_s": 11.84
+        },
+        {
+          "chars": 232,
+          "wall_s": 12.28,
+          "audio_s": 12.64
+        },
+        {
+          "chars": 178,
+          "wall_s": 9.263,
+          "audio_s": 10.0
+        }
+      ],
+      "load_s": 2.61,
+      "total_wall_s": 90.73,
+      "total_audio_s": 95.04,
+      "ok": true
+    },
+    {
+      "mode": "spk",
+      "chunking": "single",
+      "fragments": [
+        {
+          "chars": 1635,
+          "wall_s": 74.586,
+          "audio_s": 76.0
+        }
+      ],
+      "load_s": 2.37,
+      "total_wall_s": 74.59,
+      "total_audio_s": 76.0,
+      "ok": true
+    }
+  ]
+}

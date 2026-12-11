@@ -1,0 +1,8 @@
+{
+  "counterparty": "ООО «Ромашка»",
+  "document_number": "14",
+  "date": "12 марта 2026 года",
+  "amount": 145000,
+  "currency": "рублей",
+  "deadline": "1 апреля 2026 года"
+}

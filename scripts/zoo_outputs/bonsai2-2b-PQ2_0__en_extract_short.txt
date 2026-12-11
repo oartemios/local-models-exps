@@ -1,0 +1,7 @@
+{
+  "counterparty": "Acme Robotics Ltd",
+  "amount": 12400,
+  "currency": "EUR",
+  "date": "2026-05-03",
+  "deadline": "2026-06-30"
+}
