@@ -11,6 +11,6 @@ FORK="prism/kleidiai/llama-prism-b12232-f702476"
 
 exec "$FORK/llama-server" \
   --models-dir models \
-  --models-max 2 \
+  --models-max 3 \
   -ngl 99 -t 4 -c 16384 -rea off \
   --host 127.0.0.1 --port 8085
