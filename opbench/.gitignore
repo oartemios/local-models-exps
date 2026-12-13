@@ -1,1 +1,8 @@
-results/
+# Стандартные результаты opbench можно добавить в Git.
+/results/**
+!/results/*/
+!/results/*/report.md
+!/results/*/run.json
+!/results/*/rows.jsonl
+# Для локальных пробных запусков используйте --out opbench/local
+/local/
