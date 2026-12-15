@@ -1,0 +1,190 @@
+{
+  "start": "2026-12-13T04:29:14.131960+00:00",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "complete": true,
+  "runs": {
+    "C": {
+      "warm": [
+        "granite-3.1-1b-a400m-instruct-Q4_K_M",
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "models": [
+        "granite-3.1-1b-a400m-instruct-Q4_K_M",
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "count": 90,
+      "argv": [
+        "llama-server",
+        "--models-dir",
+        "models",
+        "--models-max",
+        "3",
+        "-ngl",
+        "99",
+        "-t",
+        "4",
+        "-c",
+        "16384",
+        "-rea",
+        "off",
+        "-np",
+        "1",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "52782"
+      ],
+      "before": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "loaded"
+      },
+      "after": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "loaded"
+      },
+      "slot_counts_in_log": [
+        "1"
+      ]
+    },
+    "D": {
+      "warm": [
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "models": [
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "count": 60,
+      "argv": [
+        "llama-server",
+        "--models-dir",
+        "models",
+        "--models-max",
+        "2",
+        "-ngl",
+        "99",
+        "-t",
+        "4",
+        "-c",
+        "16384",
+        "-rea",
+        "off",
+        "-np",
+        "1",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "53217"
+      ],
+      "before": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "unloaded"
+      },
+      "after": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "unloaded"
+      },
+      "slot_counts_in_log": [
+        "1"
+      ]
+    },
+    "E": {
+      "warm": [
+        "granite-3.1-1b-a400m-instruct-Q4_K_M",
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "models": [
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "count": 60,
+      "argv": [
+        "llama-server",
+        "--models-dir",
+        "models",
+        "--models-max",
+        "3",
+        "-ngl",
+        "99",
+        "-t",
+        "4",
+        "-c",
+        "16384",
+        "-rea",
+        "off",
+        "-np",
+        "1",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "53451"
+      ],
+      "before": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "loaded"
+      },
+      "after": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "loaded"
+      },
+      "slot_counts_in_log": [
+        "1"
+      ]
+    },
+    "F": {
+      "warm": [
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "models": [
+        "bonsai2-2b-PQ2_0",
+        "Qwen3-4B-Q4_K_M"
+      ],
+      "count": 60,
+      "argv": [
+        "llama-server",
+        "--models-dir",
+        "models",
+        "--models-max",
+        "3",
+        "-ngl",
+        "99",
+        "-t",
+        "4",
+        "-c",
+        "16384",
+        "-rea",
+        "off",
+        "-np",
+        "1",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "53617"
+      ],
+      "before": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "unloaded"
+      },
+      "after": {
+        "Qwen3-4B-Q4_K_M": "loaded",
+        "bonsai2-2b-PQ2_0": "loaded",
+        "granite-3.1-1b-a400m-instruct-Q4_K_M": "unloaded"
+      },
+      "slot_counts_in_log": [
+        "1"
+      ]
+    }
+  }
+}

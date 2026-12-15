@@ -1,0 +1,29 @@
+{
+  "start": "2026-12-13T04:14:25.205924+00:00",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "python": "3.11.8",
+  "args": {
+    "action": "run",
+    "url": "http://127.0.0.1:8085/v1/chat/completions",
+    "models": [
+      "granite-3.1-1b-a400m-instruct-Q4_K_M",
+      "bonsai2-2b-PQ2_0",
+      "Qwen3-4B-Q4_K_M"
+    ],
+    "order": "alternate",
+    "operation": null,
+    "limit": 256,
+    "timeout": 120,
+    "profile": "zoo.sh PrismML b12232",
+    "out": "/Users/artemorlov/Development/local-models-exps/opbench/results",
+    "input": null
+  },
+  "count": 90,
+  "code": {
+    "test_bench.py": "809a0603b3d24e019721e3c76e741f023521fced5fa27f3d886ea1e827934e89",
+    "check.py": "5159ab59f97b59b0f6b2d445d362d6d1426c54e362e80f541951fc1e6a8956bd",
+    "__init__.py": "6b6fa4ed6f526d3a82b404fc8ac6ad487244258bd65ed8940102c743d5f226b6",
+    "cases.py": "89bfff1c954f5ec86011ba7a48793597e8e2d1173e2b90ef335a512f9bc0e3a4",
+    "__main__.py": "ab93869c2957f1806a878b7a1974cfa5be602309c9f14c63bccd40bd1ac861e0"
+  }
+}

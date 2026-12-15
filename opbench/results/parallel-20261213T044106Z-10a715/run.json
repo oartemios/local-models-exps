@@ -1,0 +1,2107 @@
+{
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "start": "2026-12-13T04:41:06.934037+00:00",
+  "complete": true,
+  "runs": {
+    "1-G": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54251"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797136868.102722,
+          "rss_kib": 934544,
+          "swap": "total = 8192.00M  used = 7615.69M  free = 576.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136873.1280398,
+          "rss_kib": 1058832,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136878.154002,
+          "rss_kib": 1279680,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136882.300102,
+          "rss_kib": 1340224,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 14.17642670799978,
+      "count": 30,
+      "ok": 18,
+      "median": 0.38186699999999996,
+      "p95": 0.990119,
+      "tps": 35.62251690089349,
+      "cache_pct": 47.05882352941177,
+      "lanes": 1
+    },
+    "1-H": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54300"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797136883.0529642,
+          "rss_kib": 956848,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136888.074697,
+          "rss_kib": 1100480,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136893.098836,
+          "rss_kib": 1319488,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136895.4766889,
+          "rss_kib": 1380032,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 12.40647858302691,
+      "count": 30,
+      "ok": 18,
+      "median": 0.360022,
+      "p95": 0.813357,
+      "tps": 40.70453969838644,
+      "cache_pct": 47.05882352941177,
+      "lanes": 1
+    },
+    "1-I": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "4",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54349"
+          ],
+          "slots_seen": [
+            4
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797136896.2299972,
+          "rss_kib": 996784,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136901.315369,
+          "rss_kib": 1140576,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136906.337483,
+          "rss_kib": 1361360,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136909.618221,
+          "rss_kib": 1421936,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 13.307175582973287,
+      "count": 30,
+      "ok": 18,
+      "median": 0.37573100000000004,
+      "p95": 0.809177,
+      "tps": 37.94945041877665,
+      "cache_pct": 47.05882352941177,
+      "lanes": 1
+    },
+    "1-J": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54403"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797136910.376124,
+          "rss_kib": 954000,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136915.3977642,
+          "rss_kib": 1338640,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136920.424331,
+          "rss_kib": 1707504,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136922.532575,
+          "rss_kib": 1828768,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 12.139276125002652,
+      "count": 30,
+      "ok": 18,
+      "median": 0.6662954999999999,
+      "p95": 1.753923,
+      "tps": 41.60050358850287,
+      "cache_pct": 37.545018007202884,
+      "lanes": 2
+    },
+    "1-K": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "4",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54445"
+          ],
+          "slots_seen": [
+            4
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797136923.2848902,
+          "rss_kib": 997152,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136928.306495,
+          "rss_kib": 1554208,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136933.333359,
+          "rss_kib": 2082272,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136936.763849,
+          "rss_kib": 2449680,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 13.461699209001381,
+      "count": 30,
+      "ok": 18,
+      "median": 1.4727775,
+      "p95": 3.518263,
+      "tps": 37.51383775254194,
+      "cache_pct": 19.56782713085234,
+      "lanes": 4
+    },
+    "1-L0": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54492"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54496"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797136939.079019,
+          "rss_kib": 5872624,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136944.124568,
+          "rss_kib": 5981024,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136949.179096,
+          "rss_kib": 5981536,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136954.217796,
+          "rss_kib": 5982048,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136959.254067,
+          "rss_kib": 6108864,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136964.2980978,
+          "rss_kib": 6190112,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136969.3463922,
+          "rss_kib": 6198256,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136974.400586,
+          "rss_kib": 6273216,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136979.109146,
+          "rss_kib": 6262080,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 39.98378650000086,
+      "count": 60,
+      "ok": 40,
+      "median": 0.5712825,
+      "p95": 1.703068,
+      "tps": 23.934701632122295,
+      "cache_pct": 54.83399151674711,
+      "lanes": 1
+    },
+    "1-L": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54597"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54601"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797136981.3410869,
+          "rss_kib": 5875040,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136986.3914912,
+          "rss_kib": 6021520,
+          "swap": "total = 8192.00M  used = 7575.69M  free = 616.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136991.4495811,
+          "rss_kib": 6083792,
+          "swap": "total = 8192.00M  used = 7567.69M  free = 624.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797136996.489963,
+          "rss_kib": 6179952,
+          "swap": "total = 8192.00M  used = 7567.69M  free = 624.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137001.536299,
+          "rss_kib": 6330224,
+          "swap": "total = 8192.00M  used = 7567.69M  free = 624.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137006.5860531,
+          "rss_kib": 5918208,
+          "swap": "total = 8192.00M  used = 7567.69M  free = 624.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137011.6562681,
+          "rss_kib": 5955968,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137016.7051,
+          "rss_kib": 5972000,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137019.492036,
+          "rss_kib": 5972000,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 38.10431745799724,
+      "count": 60,
+      "ok": 40,
+      "median": 0.74395,
+      "p95": 2.952057,
+      "tps": 25.11526419689607,
+      "cache_pct": 54.83399151674711,
+      "lanes": 2
+    },
+    "1-M0": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54701"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54705"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797137021.7347252,
+          "rss_kib": 5897792,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137026.7852669,
+          "rss_kib": 6063712,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137031.851645,
+          "rss_kib": 6063808,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137036.8924851,
+          "rss_kib": 6063840,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137041.940898,
+          "rss_kib": 6192432,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137046.9875069,
+          "rss_kib": 5930464,
+          "swap": "total = 8192.00M  used = 7559.69M  free = 632.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137052.0452769,
+          "rss_kib": 5994528,
+          "swap": "total = 8192.00M  used = 7551.69M  free = 640.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137057.096256,
+          "rss_kib": 6065280,
+          "swap": "total = 8192.00M  used = 7543.69M  free = 648.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137062.153718,
+          "rss_kib": 6102496,
+          "swap": "total = 8192.00M  used = 7543.69M  free = 648.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137064.502162,
+          "rss_kib": 6102528,
+          "swap": "total = 8192.00M  used = 7543.69M  free = 648.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 42.721025207982166,
+      "count": 60,
+      "ok": 40,
+      "median": 0.6400675,
+      "p95": 1.726613,
+      "tps": 22.40114780347524,
+      "cache_pct": 54.81936521866316,
+      "lanes": 1
+    },
+    "1-M": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54811"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "54819"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797137067.34516,
+          "rss_kib": 5898080,
+          "swap": "total = 8192.00M  used = 7543.69M  free = 648.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137072.4003992,
+          "rss_kib": 6225200,
+          "swap": "total = 8192.00M  used = 7543.69M  free = 648.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137077.4821088,
+          "rss_kib": 5880256,
+          "swap": "total = 8192.00M  used = 7535.69M  free = 656.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137082.527282,
+          "rss_kib": 6064992,
+          "swap": "total = 8192.00M  used = 7519.69M  free = 672.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137087.5774562,
+          "rss_kib": 6245632,
+          "swap": "total = 8192.00M  used = 7519.69M  free = 672.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137092.627248,
+          "rss_kib": 6424144,
+          "swap": "total = 8192.00M  used = 7519.69M  free = 672.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137097.6776488,
+          "rss_kib": 6423776,
+          "swap": "total = 8192.00M  used = 7519.69M  free = 672.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137102.74294,
+          "rss_kib": 6224784,
+          "swap": "total = 8192.00M  used = 7519.69M  free = 672.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137107.813642,
+          "rss_kib": 6224000,
+          "swap": "total = 8192.00M  used = 7519.69M  free = 672.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137112.298399,
+          "rss_kib": 5903488,
+          "swap": "total = 8192.00M  used = 7487.69M  free = 704.31M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 44.900977709010476,
+      "count": 60,
+      "ok": 40,
+      "median": 1.645601,
+      "p95": 6.632467,
+      "tps": 21.313567072013992,
+      "cache_pct": 44.85885622348984,
+      "lanes": 4
+    },
+    "1-N0": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "0",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55020"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55037"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797137141.1822238,
+          "rss_kib": 6219536,
+          "swap": "total = 8192.00M  used = 7463.62M  free = 728.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137146.665399,
+          "rss_kib": 6146336,
+          "swap": "total = 8192.00M  used = 7455.62M  free = 736.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137151.725112,
+          "rss_kib": 6148192,
+          "swap": "total = 8192.00M  used = 7439.62M  free = 752.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137156.782893,
+          "rss_kib": 6060896,
+          "swap": "total = 8192.00M  used = 7399.62M  free = 792.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137161.834112,
+          "rss_kib": 6044768,
+          "swap": "total = 8192.00M  used = 7399.62M  free = 792.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137166.9186912,
+          "rss_kib": 6178416,
+          "swap": "total = 8192.00M  used = 7399.62M  free = 792.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137173.758312,
+          "rss_kib": 6127392,
+          "swap": "total = 8192.00M  used = 7391.62M  free = 800.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137702.647771,
+          "rss_kib": 4953680,
+          "swap": "total = 8192.00M  used = 7335.62M  free = 856.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137708.853628,
+          "rss_kib": 5520672,
+          "swap": "total = 8192.00M  used = 7263.62M  free = 928.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137713.898303,
+          "rss_kib": 5561328,
+          "swap": "total = 8192.00M  used = 7263.62M  free = 928.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137718.97195,
+          "rss_kib": 5441184,
+          "swap": "total = 8192.00M  used = 7263.62M  free = 928.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137724.039351,
+          "rss_kib": 5479488,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137729.0845811,
+          "rss_kib": 5605696,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137734.1678631,
+          "rss_kib": 5525424,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137735.199182,
+          "rss_kib": 5523360,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 70.46075629201368,
+      "count": 60,
+      "ok": 40,
+      "median": 0.858819,
+      "p95": 2.69654,
+      "tps": 13.582028498727176,
+      "cache_pct": 54.83399151674711,
+      "lanes": 1
+    },
+    "1-N": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "0",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55473"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55480"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797137738.195421,
+          "rss_kib": 6280432,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137743.2448692,
+          "rss_kib": 6218576,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137748.331182,
+          "rss_kib": 6044080,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137753.409167,
+          "rss_kib": 6011024,
+          "swap": "total = 8192.00M  used = 7255.62M  free = 936.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137758.4751492,
+          "rss_kib": 6183200,
+          "swap": "total = 8192.00M  used = 7247.62M  free = 944.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137763.534582,
+          "rss_kib": 6268896,
+          "swap": "total = 8192.00M  used = 7247.62M  free = 944.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137768.61428,
+          "rss_kib": 6302144,
+          "swap": "total = 8192.00M  used = 7247.62M  free = 944.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137773.634563,
+          "rss_kib": 6268704,
+          "swap": "total = 8192.00M  used = 7247.62M  free = 944.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 35.39375800002017,
+      "count": 60,
+      "ok": 40,
+      "median": 0.720547,
+      "p95": 2.778296,
+      "tps": 27.038665970407962,
+      "cache_pct": 54.83399151674711,
+      "lanes": 2
+    },
+    "2-N": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "0",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55619"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55626"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797137776.150511,
+          "rss_kib": 6358432,
+          "swap": "total = 8192.00M  used = 7247.62M  free = 944.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137781.203752,
+          "rss_kib": 6515168,
+          "swap": "total = 8192.00M  used = 7247.62M  free = 944.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137786.289699,
+          "rss_kib": 6576832,
+          "swap": "total = 8192.00M  used = 7239.62M  free = 952.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137791.357609,
+          "rss_kib": 6597536,
+          "swap": "total = 8192.00M  used = 7239.62M  free = 952.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137796.454821,
+          "rss_kib": 6324672,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137801.547329,
+          "rss_kib": 6339216,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137806.624018,
+          "rss_kib": 6321440,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137809.953506,
+          "rss_kib": 6318304,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 33.75390462501673,
+      "count": 60,
+      "ok": 40,
+      "median": 0.8211895,
+      "p95": 2.275372,
+      "tps": 28.35227540729373,
+      "cache_pct": 54.83399151674711,
+      "lanes": 2
+    },
+    "2-N0": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "0",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55803"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "55808"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797137812.431326,
+          "rss_kib": 6362704,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137817.484215,
+          "rss_kib": 6501456,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137822.5548291,
+          "rss_kib": 6369840,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137827.6032808,
+          "rss_kib": 6129088,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797137832.6530828,
+          "rss_kib": 6234000,
+          "swap": "total = 8192.00M  used = 7223.62M  free = 968.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138260.1723661,
+          "rss_kib": 5769376,
+          "swap": "total = 8192.00M  used = 7199.62M  free = 992.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138265.235986,
+          "rss_kib": 5716432,
+          "swap": "total = 8192.00M  used = 7199.62M  free = 992.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138270.301942,
+          "rss_kib": 5664048,
+          "swap": "total = 8192.00M  used = 7191.62M  free = 1000.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138275.4474518,
+          "rss_kib": 5770832,
+          "swap": "total = 8192.00M  used = 7191.62M  free = 1000.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138280.511001,
+          "rss_kib": 5844864,
+          "swap": "total = 8192.00M  used = 7191.62M  free = 1000.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138285.582853,
+          "rss_kib": 5845056,
+          "swap": "total = 8192.00M  used = 7183.62M  free = 1008.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138287.458343,
+          "rss_kib": 5845072,
+          "swap": "total = 8192.00M  used = 7183.62M  free = 1008.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 52.57993320800597,
+      "count": 60,
+      "ok": 40,
+      "median": 0.7318005000000001,
+      "p95": 1.844999,
+      "tps": 18.200859940504536,
+      "cache_pct": 54.83399151674711,
+      "lanes": 1
+    },
+    "2-M": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56123"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56130"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138289.946337,
+          "rss_kib": 5888416,
+          "swap": "total = 8192.00M  used = 7175.62M  free = 1016.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138294.9964259,
+          "rss_kib": 6070400,
+          "swap": "total = 8192.00M  used = 7175.62M  free = 1016.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138300.055329,
+          "rss_kib": 6005504,
+          "swap": "total = 8192.00M  used = 7175.62M  free = 1016.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138305.113523,
+          "rss_kib": 6100240,
+          "swap": "total = 8192.00M  used = 7175.62M  free = 1016.38M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138310.165482,
+          "rss_kib": 5859472,
+          "swap": "total = 8192.00M  used = 7310.56M  free = 881.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138315.232934,
+          "rss_kib": 5850288,
+          "swap": "total = 8192.00M  used = 7302.56M  free = 889.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138321.391541,
+          "rss_kib": 5613792,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138326.441879,
+          "rss_kib": 5662368,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138330.760391,
+          "rss_kib": 5670896,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 40.765570332994685,
+      "count": 60,
+      "ok": 40,
+      "median": 1.5955475,
+      "p95": 5.623195,
+      "tps": 23.47569265394104,
+      "cache_pct": 44.85885622348984,
+      "lanes": 4
+    },
+    "2-M0": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56328"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56333"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138333.2542322,
+          "rss_kib": 5895088,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138338.301216,
+          "rss_kib": 6060704,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138343.355219,
+          "rss_kib": 6060800,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138348.393286,
+          "rss_kib": 6060784,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138353.43535,
+          "rss_kib": 5935904,
+          "swap": "total = 8192.00M  used = 7270.56M  free = 921.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138358.486173,
+          "rss_kib": 6019600,
+          "swap": "total = 8192.00M  used = 7262.56M  free = 929.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138363.5494468,
+          "rss_kib": 6053616,
+          "swap": "total = 8192.00M  used = 7262.56M  free = 929.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138368.594065,
+          "rss_kib": 6088192,
+          "swap": "total = 8192.00M  used = 7262.56M  free = 929.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138373.630226,
+          "rss_kib": 6081216,
+          "swap": "total = 8192.00M  used = 7262.56M  free = 929.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 40.32858570798999,
+      "count": 60,
+      "ok": 40,
+      "median": 0.575118,
+      "p95": 1.705584,
+      "tps": 23.730065986677957,
+      "cache_pct": 54.81936521866316,
+      "lanes": 1
+    },
+    "2-L": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56434"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56438"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138375.855345,
+          "rss_kib": 5875376,
+          "swap": "total = 8192.00M  used = 7262.56M  free = 929.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138380.905364,
+          "rss_kib": 6021920,
+          "swap": "total = 8192.00M  used = 7262.56M  free = 929.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138385.9671419,
+          "rss_kib": 6021984,
+          "swap": "total = 8192.00M  used = 7262.56M  free = 929.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138391.010444,
+          "rss_kib": 6159344,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138396.0519612,
+          "rss_kib": 5991184,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138401.1001642,
+          "rss_kib": 5982368,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138406.1483462,
+          "rss_kib": 6021184,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138411.210355,
+          "rss_kib": 5934800,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138413.213253,
+          "rss_kib": 5934800,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 37.30979154101806,
+      "count": 60,
+      "ok": 40,
+      "median": 0.7199325000000001,
+      "p95": 3.008459,
+      "tps": 25.65010310893543,
+      "cache_pct": 54.83399151674711,
+      "lanes": 2
+    },
+    "2-L0": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56537"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56541"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138415.382679,
+          "rss_kib": 5877344,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138420.432647,
+          "rss_kib": 6023616,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138425.5023098,
+          "rss_kib": 6023680,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138430.5495949,
+          "rss_kib": 6023664,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138435.591223,
+          "rss_kib": 6150256,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138440.636179,
+          "rss_kib": 5980048,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138445.687047,
+          "rss_kib": 6057904,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138450.737969,
+          "rss_kib": 5917296,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138455.629971,
+          "rss_kib": 5907680,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 40.200803415995324,
+      "count": 60,
+      "ok": 40,
+      "median": 0.570754,
+      "p95": 1.696866,
+      "tps": 23.80549438519986,
+      "cache_pct": 54.83399151674711,
+      "lanes": 1
+    },
+    "2-K": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "4",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56637"
+          ],
+          "slots_seen": [
+            4
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138456.548233,
+          "rss_kib": 996976,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138461.56957,
+          "rss_kib": 1554272,
+          "swap": "total = 8192.00M  used = 7254.56M  free = 937.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138466.598237,
+          "rss_kib": 2082784,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138469.861415,
+          "rss_kib": 2450352,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 13.296210707980208,
+      "count": 30,
+      "ok": 18,
+      "median": 1.4372315,
+      "p95": 3.44269,
+      "tps": 37.98074587498119,
+      "cache_pct": 19.56782713085234,
+      "lanes": 4
+    },
+    "2-J": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56687"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138470.613708,
+          "rss_kib": 957120,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138475.634111,
+          "rss_kib": 1343264,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138480.657762,
+          "rss_kib": 1711792,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138482.569838,
+          "rss_kib": 1833296,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 11.93865475000348,
+      "count": 30,
+      "ok": 18,
+      "median": 0.636316,
+      "p95": 1.74546,
+      "tps": 42.29957315750779,
+      "cache_pct": 37.545018007202884,
+      "lanes": 2
+    },
+    "2-I": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "4",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56724"
+          ],
+          "slots_seen": [
+            4
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138483.324269,
+          "rss_kib": 998752,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138488.346376,
+          "rss_kib": 1142448,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138493.370978,
+          "rss_kib": 1363280,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138495.620506,
+          "rss_kib": 1423808,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 12.27862687499146,
+      "count": 30,
+      "ok": 18,
+      "median": 0.36028950000000004,
+      "p95": 0.805175,
+      "tps": 41.12837739442679,
+      "cache_pct": 47.05882352941177,
+      "lanes": 1
+    },
+    "2-H": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "2",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56771"
+          ],
+          "slots_seen": [
+            2
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138496.339854,
+          "rss_kib": 955952,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138501.361428,
+          "rss_kib": 1099504,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138506.384377,
+          "rss_kib": 1318560,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138508.663151,
+          "rss_kib": 1379088,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 12.306219666992547,
+      "count": 30,
+      "ok": 18,
+      "median": 0.3606205,
+      "p95": 0.808608,
+      "tps": 41.036160060956746,
+      "cache_pct": 47.05882352941177,
+      "lanes": 1
+    },
+    "2-G": {
+      "servers": {
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "56812"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "samples": [
+        {
+          "time": 1797138509.4132612,
+          "rss_kib": 936112,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138514.4349608,
+          "rss_kib": 1060464,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138519.457623,
+          "rss_kib": 1281280,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "time": 1797138521.799958,
+          "rss_kib": 1341824,
+          "swap": "total = 8192.00M  used = 7246.56M  free = 945.44M  (encrypted)",
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ],
+      "wall": 12.369479791988852,
+      "count": 30,
+      "ok": 18,
+      "median": 0.36297500000000005,
+      "p95": 0.818934,
+      "tps": 40.826292495102784,
+      "cache_pct": 47.05882352941177,
+      "lanes": 1
+    }
+  }
+}
