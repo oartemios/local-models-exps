@@ -1,0 +1,573 @@
+{
+  "complete": true,
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "runs": {
+    "O": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60232"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348537.2764091,
+        "rss_kib": 4853952,
+        "swap": "total = 7168.00M  used = 5924.88M  free = 1243.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 207110,
+          "Pageins": 59902647,
+          "Pageouts": 359518,
+          "Swapins": 8579325,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 144.35667375000776,
+      "ok": 2,
+      "calls": 6,
+      "prompt": 24592,
+      "cache": 0,
+      "cost": 72.17833687500388,
+      "outliers": 0,
+      "overlaps": 0,
+      "selector_ok": 0,
+      "after": {
+        "time": 1797348681.663389,
+        "rss_kib": 4895520,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 192833,
+          "Pageins": 59913884,
+          "Pageouts": 359783,
+          "Swapins": 8579619,
+          "Swapouts": 14054128
+        }
+      }
+    },
+    "P": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60323"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348683.074976,
+        "rss_kib": 4942640,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 190793,
+          "Pageins": 59913960,
+          "Pageouts": 359783,
+          "Swapins": 8579635,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 38.050259541982086,
+      "ok": 2,
+      "calls": 6,
+      "prompt": 4433,
+      "cache": 20159,
+      "cost": 19.025129770991043,
+      "outliers": 0,
+      "overlaps": 0,
+      "selector_ok": 0,
+      "after": {
+        "time": 1797348721.1540852,
+        "rss_kib": 4976208,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 189175,
+          "Pageins": 59915860,
+          "Pageouts": 359879,
+          "Swapins": 8579714,
+          "Swapouts": 14054128
+        }
+      }
+    },
+    "Q": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60362"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348722.574592,
+        "rss_kib": 4943600,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 189169,
+          "Pageins": 59916022,
+          "Pageouts": 359879,
+          "Swapins": 8579714,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 31.442758333985694,
+      "ok": 2,
+      "calls": 6,
+      "prompt": 4438,
+      "cache": 4334,
+      "cost": 15.721379166992847,
+      "outliers": 0,
+      "overlaps": 0,
+      "selector_ok": 0,
+      "after": {
+        "time": 1797348754.064706,
+        "rss_kib": 5685472,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 218171,
+          "Pageins": 59917102,
+          "Pageouts": 360015,
+          "Swapins": 8579761,
+          "Swapouts": 14054128
+        }
+      }
+    },
+    "R": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60417"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348755.484638,
+        "rss_kib": 4941936,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 205953,
+          "Pageins": 59917184,
+          "Pageouts": 360015,
+          "Swapins": 8579769,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 19.334463624982163,
+      "ok": 5,
+      "calls": 6,
+      "prompt": 2276,
+      "cache": 370,
+      "cost": 3.8668927249964327,
+      "outliers": 0,
+      "overlaps": 0,
+      "selector_ok": 0,
+      "after": {
+        "time": 1797348774.84719,
+        "rss_kib": 5295984,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 197655,
+          "Pageins": 59917310,
+          "Pageouts": 360021,
+          "Swapins": 8579789,
+          "Swapouts": 14054128
+        }
+      }
+    },
+    "S": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60437"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "0",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60444"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348777.4400609,
+        "rss_kib": 6231424,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 221145,
+          "Pageins": 59951260,
+          "Pageouts": 360036,
+          "Swapins": 8579801,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 33.9940129579918,
+      "ok": 2,
+      "calls": 12,
+      "prompt": 4960,
+      "cache": 4486,
+      "cost": 16.9970064789959,
+      "outliers": 0,
+      "overlaps": 0,
+      "selector_ok": 4,
+      "after": {
+        "time": 1797348811.489928,
+        "rss_kib": 6600048,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 266105,
+          "Pageins": 59953529,
+          "Pageouts": 360120,
+          "Swapins": 8579825,
+          "Swapouts": 14054128
+        }
+      }
+    },
+    "T": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60482"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        },
+        "bonsai2-2b-PQ2_0": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/bonsai2-2b-PQ2_0.gguf",
+            "-ngl",
+            "0",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60489"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348813.944808,
+        "rss_kib": 6360336,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 235835,
+          "Pageins": 59955945,
+          "Pageouts": 360120,
+          "Swapins": 8579833,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 32.07313995799632,
+      "ok": 2,
+      "calls": 12,
+      "prompt": 4960,
+      "cache": 4486,
+      "cost": 16.03656997899816,
+      "outliers": 0,
+      "overlaps": 5,
+      "selector_ok": 4,
+      "after": {
+        "time": 1797348846.053365,
+        "rss_kib": 6619440,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 252799,
+          "Pageins": 59961681,
+          "Pageouts": 360215,
+          "Swapins": 8579865,
+          "Swapouts": 14054128
+        }
+      }
+    },
+    "U": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60522"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348847.5628421,
+        "rss_kib": 4942096,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 232662,
+          "Pageins": 59961849,
+          "Pageouts": 360215,
+          "Swapins": 8579865,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 24.09331616599229,
+      "ok": 4,
+      "calls": 6,
+      "prompt": 2786,
+      "cache": 6758,
+      "cost": 6.023329041498073,
+      "outliers": 0,
+      "overlaps": 0,
+      "selector_ok": 0,
+      "after": {
+        "time": 1797348871.6866748,
+        "rss_kib": 4973360,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 213420,
+          "Pageins": 59962525,
+          "Pageouts": 360215,
+          "Swapins": 8579881,
+          "Swapouts": 14054128
+        }
+      }
+    },
+    "V": {
+      "servers": {
+        "Qwen3-4B-Q4_K_M": {
+          "argv": [
+            "llama-server",
+            "-m",
+            "models/Qwen3-4B-Q4_K_M.gguf",
+            "-ngl",
+            "99",
+            "-np",
+            "1",
+            "-c",
+            "16384",
+            "-t",
+            "4",
+            "-rea",
+            "off",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "60548"
+          ],
+          "slots_seen": [
+            1
+          ],
+          "offload": []
+        }
+      },
+      "before": {
+        "time": 1797348873.09473,
+        "rss_kib": 4941248,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 213289,
+          "Pageins": 59962570,
+          "Pageouts": 360215,
+          "Swapins": 8579917,
+          "Swapouts": 14054128
+        }
+      },
+      "wall": 22.125922875013202,
+      "ok": 5,
+      "calls": 6,
+      "prompt": 2754,
+      "cache": 391,
+      "cost": 4.425184575002641,
+      "outliers": 0,
+      "overlaps": 0,
+      "selector_ok": 0,
+      "after": {
+        "time": 1797348895.24911,
+        "rss_kib": 5376096,
+        "swap": "total = 7168.00M  used = 5900.88M  free = 1267.12M  (encrypted)",
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "vm_pages": {
+          "Pages occupied by compressor": 193494,
+          "Pageins": 59976948,
+          "Pageouts": 360225,
+          "Swapins": 8579957,
+          "Swapouts": 14054128
+        }
+      }
+    }
+  },
+  "sources": {
+    "__main__.py": "ab93869c2957f1806a878b7a1974cfa5be602309c9f14c63bccd40bd1ac861e0",
+    "check.py": "5159ab59f97b59b0f6b2d445d362d6d1426c54e362e80f541951fc1e6a8956bd",
+    "residency.py": "8fbe1870907abf29b83c3a4cb9788d90b9aadde5acc7d9e40325f5132a39149e"
+  }
+}
