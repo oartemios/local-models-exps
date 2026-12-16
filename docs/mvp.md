@@ -74,17 +74,21 @@ Allowlist команд и cwd не ограничивают исполняемы
 
 ```json
 {
+  "schema_version": 1,
   "task_id": "kb-instruction-001",
   "goal": "Выбрать документ с поручением и извлечь поручение со сроком",
   "workspace_ref": "public-snapshot:kb-2026-12",
+  "result_ref": {"$ref": {"op_id": "extract_instruction", "pointer": ""}},
   "operations": [
     {
       "op_id": "find_file",
       "kind": "context",
+      "execution": "llm",
       "inputs": {
         "question": "В каком документе есть поручение со сроком?",
         "candidates": ["docs/a.md", "docs/b.md", "docs/c.md"]
       },
+      "input_types": {"question": "string", "candidates": "array"},
       "depends_on": [],
       "output_schema": {
         "type": "object",
@@ -99,10 +103,12 @@ Allowlist команд и cwd не ограничивают исполняемы
     {
       "op_id": "extract_instruction",
       "kind": "extract",
+      "execution": "llm",
       "inputs": {
         "file": {"$ref": {"op_id": "find_file", "pointer": "/path"}},
         "fields": ["instruction", "deadline"]
       },
+      "input_types": {"file": "string", "fields": "array"},
       "depends_on": ["find_file"],
       "output_schema": {
         "type": "object",
@@ -120,9 +126,11 @@ Allowlist команд и cwd не ограничивают исполняемы
     {
       "op_id": "check_structure",
       "kind": "verify",
+      "execution": "code",
       "inputs": {
         "candidate": {"$ref": {"op_id": "extract_instruction", "pointer": ""}}
       },
+      "input_types": {"candidate": "object"},
       "depends_on": ["extract_instruction"],
       "verifier_id": "public.structure",
       "effect": "pure",
@@ -136,23 +144,35 @@ Allowlist команд и cwd не ограничивают исполняемы
 
 Пояснения к примеру:
 
+- `result_ref` явно задаёт источник итогового значения задачи — принятый
+  результат `extract_instruction` (pointer `""` — значение целиком). Источником
+  может быть любая принятая операция плана, не обязательно последняя;
+  `check_structure` не заменяет поручение своим ответом. `TaskResult.ready` —
+  кандидат для внешнего checker, не вердикт `ok` (architecture.md §4.1.1, §4.8).
+- `execution` задаёт способ исполнения явно и не выводится из `kind`:
+  `find_file` и `extract_instruction` — модельные операции (`llm`), W направляет
+  обе в `primary`, X — в `fast` (experiment-protocol.md §1); `check_structure` —
+  детерминированная кодовая проверка (`code`) в обоих вариантах. Маршрутизация
+  моделей применяется только к `llm` (architecture.md §4.1, §4.2).
+- `input_types` — полная карта типов верхних полей входа; проверка после
+  разрешения ссылок, без приведения (architecture.md §4.5).
 - `output_schema` публичная и задана независимо от эталона; ключи/типы не выводятся
   из `expected` (reviewer C1, architecture.md §11). Сравнение с эталоном выполняет
   внешний checker стенда односторонне, без записи в состояние ядра.
-- `find_file` и `extract_instruction` — модельные операции: W направляет обе в
-  `primary`, X — в `fast` (experiment-protocol.md §1). `check_structure` —
-  детерминированная кодовая проверка в обоих вариантах; `kind` не определяет
-  исполнителя (architecture.md §4.1).
 - `$ref` в поле `file` разрешается до вызова исполнителя из принятого
-  `ExecutionResult.value` операции `find_file`; pointer `/path` указывает на поле
-  этого значения, pointer `""` — на значение целиком. Отсутствующий путь или
-  несовпадение типа дают явную ошибку входа без вызова модели.
+  значения операции `find_file` (`AcceptedOutput.value`); pointer `/path`
+  указывает на поле этого значения, pointer `""` — на значение целиком.
+  Отсутствующий путь или несовпадение типа дают явную ошибку входа без вызова
+  модели.
 - Если `find_file` отклонён, `extract_instruction` и `check_structure` получают
-  `blocked`; у задачи один внешний итог. Независимые операции, если они есть в плане,
-  продолжаются в пределах общего бюджета.
-- Числа лимитов в примере иллюстративные; точная структура `Limits`, единицы и
-  `schema_version` фиксируются в `contracts.py` на шаге 1 (reviewer m1). Рабочие
-  бюджеты определяются калибровкой до физического сравнения
+  `blocked`; `TaskResult` переносит статус источника итога: `extract_instruction`
+  заблокирован, поэтому `status = "blocked"`, `error = "source_blocked"`
+  (`source_rejected` возник бы при отклонении самого источника итога). У задачи
+  один внешний итог. Независимые операции, если они есть в плане, продолжаются
+  в пределах общего бюджета.
+- `schema_version`, структура `Limits` и единицы зафиксированы в `contracts.py`
+  (W1; reviewer m1). Числа лимитов в примере иллюстративные; рабочие бюджеты
+  определяются калибровкой до физического сравнения
   (experiment-protocol.md §4).
 
 ## 4. MVP-2 и что не входит в первоначальный MVP

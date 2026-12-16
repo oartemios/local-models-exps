@@ -37,9 +37,11 @@ experimenter (измеримость) и reviewer (независимая кри
 
 - **W:** все модельные операции направляются в `primary` (решение 9).
 - **X:** `context` и `extract` направляются в `fast`, остальные — в `primary`
-  (решение 9).
+  (решение 9). Таблица применяется только к операциям с `execution=llm`;
+  операции `code`/`tool` в маршрутизации моделей не участвуют
+  (architecture.md §4.2).
 
-| Тип | Роль в X |
+| Тип операции при execution=llm | Роль в X |
 |---|---|
 | `context`, `extract` | `fast` |
 | `classify`, `edit`, `tool`, `verify` | `primary` |
