@@ -1,0 +1,155 @@
+{
+ "_stage": "W2 complete and accepted (commit 2126f10, 259 tests OK, review cycle 8 verdict ready); post-verdict polish J verified",
+ "ses_d7bdfaef6ffeRglMJYy599KTMJ": {
+  "context_current_pct": 37,
+  "context_current_tokens": null,
+  "terminal_address": "t2r",
+  "screen_observed_at_ms": 1797520680000,
+  "note": "pct сообщён пользователем на цикле 6; токены экрана не снимались"
+ },
+ "ses_d7bbd3e21ffenFeyQ05rW49HpT": {
+  "context_current_pct": 4,
+  "context_current_tokens": 44700,
+  "terminal_address": "t4k",
+  "screen_observed_at_ms": 1797515370000,
+  "note": "последнее наблюдение экрана лидера; сессия завершена (retired)"
+ },
+ "ses_d7bb7f7cbffe06xSX7PZJOx6au": {
+  "context_current_pct": 15,
+  "context_current_tokens": 145300,
+  "terminal_address": "t4m",
+  "screen_observed_at_ms": 1797516000000,
+  "note": "последнее наблюдение экрана лидера; сессия завершена (retired)"
+ },
+ "ses_d7bb042fcfferaT8krH2sr6lL4": {
+  "context_current_pct": 2,
+  "context_current_tokens": 12000,
+  "terminal_address": "t4n",
+  "screen_observed_at_ms": 1797516210000,
+  "note": "последнее наблюдение экрана лидера; сессия завершена (retired)"
+ },
+ "ses_d7baa9b0cffeq14jYmwJHW4v78": {
+  "context_current_pct": 18,
+  "context_current_tokens": 179700,
+  "terminal_address": "t4p",
+  "screen_observed_at_ms": 1797517200000,
+  "note": "последнее наблюдение экрана лидера; сессия завершена (retired)"
+ },
+ "ses_d7b899a6cffeD4zPkw7LgUWHHQ": {
+  "context_current_pct": 6,
+  "context_current_tokens": 37200,
+  "terminal_address": "t4s",
+  "screen_observed_at_ms": 1797517770000,
+  "note": "последнее наблюдение экрана лидера; сессия завершена (retired)"
+ },
+ "ses_d7b728b04ffeSax44U419TA8Db": {
+  "context_current_pct": 11,
+  "context_current_tokens": 68500,
+  "terminal_address": "t4x",
+  "screen_observed_at_ms": 1797520260000,
+  "note": "последнее наблюдение экрана лидера; сессия завершена (retired)"
+ },
+ "ses_d7b6cf93dffeF1KT71G3hka7ng": {
+  "context_current_pct": 24,
+  "context_current_tokens": 149100,
+  "terminal_address": "t4z",
+  "screen_observed_at_ms": 1797520650000,
+  "note": "последнее наблюдение экрана лидера; сессия завершена (retired)"
+ },
+ "_cycle_boundaries": [
+  [
+   "leader_context_restoration",
+   1797513040175,
+   1797515059000
+  ],
+  [
+   "Задание W2-A: брифинг brief-a.txt",
+   1797515297260,
+   1797515588657
+  ],
+  [
+   "Задание W2-B: брифинг и контракт",
+   1797515642943,
+   1797516040557
+  ],
+  [
+   "Независимое ревью этапа W2",
+   1797516147984,
+   1797516274624
+  ],
+  [
+   "W2-C: правки по ревью",
+   1797516518655,
+   1797517461555
+  ],
+  [
+   "Повторное ревью W2 после правок",
+   1797517711930,
+   1797517841826
+  ],
+  [
+   "W2-D правки по ревью",
+   1797517999695,
+   1797518537778
+  ],
+  [
+   "Финальная приёмка W2 после D1–D6",
+   1797518681503,
+   1797518804742
+  ],
+  [
+   "W2-E правки по третьему ревью",
+   1797518894503,
+   1797519167894
+  ],
+  [
+   "Финальная приёмка W2 после пакета E",
+   1797519226555,
+   1797519364420
+  ],
+  [
+   "Правки W2-F по четвёртому ревью",
+   1797519438907,
+   1797520135165
+  ],
+  [
+   "Финальная приёмка W2 после пакета F",
+   1797520192775,
+   1797520297181
+  ],
+  [
+   "Типизация ФС-границ W2-G",
+   1797520329118,
+   1797520492603
+  ],
+  [
+   "Финальная приёмка W2 после пакета G",
+   1797520557786,
+   1797520674435
+  ],
+  [
+   "W2-H sixth review fixes",
+   1797520721102,
+   1797520873170
+  ],
+  [
+   "Финальная приёмка этапа W2",
+   1797520942210,
+   1797521105357
+  ],
+  [
+   "Правки W2-I по седьмому ревью",
+   1797521247371,
+   1797521668769
+  ],
+  [
+   "Финальная приёмка этапа W2",
+   1797522445983,
+   1797522513522
+  ]
+ ],
+ "_collection_window": [
+  1797521040000,
+  1797523265830
+ ]
+}
