@@ -55,10 +55,23 @@ from .refs import (
     resolve_inputs,
     validate_pointer,
 )
+from .telemetry import ATTEMPT_STATUSES, AttemptRecord
+from .state import (
+    ExecutionScope,
+    StateChanges,
+    StateError,
+    StateStore,
+    TaskLease,
+    TaskState,
+)
+from .router import RouteError, StaticRouter
+from .runtime import Clock, Runtime, SystemClock
 
 __all__ = [
     "AcceptedOutput",
     "ArtifactRef",
+    "ATTEMPT_STATUSES",
+    "AttemptRecord",
     "ContractError",
     "EFFECTS",
     "EXECUTION_KINDS",
@@ -108,4 +121,15 @@ __all__ = [
     "task_from_json",
     "to_json_value",
     "validate_pointer",
+    "ExecutionScope",
+    "StateChanges",
+    "StateError",
+    "StateStore",
+    "TaskLease",
+    "TaskState",
+    "Clock",
+    "SystemClock",
+    "Runtime",
+    "StaticRouter",
+    "RouteError",
 ]

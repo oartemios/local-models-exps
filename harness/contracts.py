@@ -253,13 +253,16 @@ def canonical_json(value):
         freeze(value, max_depth=2 * MAX_DEPTH),
         max_depth=2 * MAX_DEPTH,
     )
-    return json.dumps(
-        projected,
-        sort_keys=True,
-        separators=(",", ":"),
-        ensure_ascii=False,
-        allow_nan=False,
-    )
+    try:
+        return json.dumps(
+            projected,
+            sort_keys=True,
+            separators=(",", ":"),
+            ensure_ascii=False,
+            allow_nan=False,
+        )
+    except (ValueError, TypeError, OverflowError, RecursionError):
+        raise ContractError("serialization_failed") from None
 
 
 # --- Контракты -------------------------------------------------------------

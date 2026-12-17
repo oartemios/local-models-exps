@@ -1,5 +1,7 @@
 import json
+import sys
 import unittest
+from unittest import mock
 from types import MappingProxyType
 from typing import get_args, get_type_hints
 
@@ -918,6 +920,44 @@ class JsonBoundaryTests(unittest.TestCase):
             task.operations[0].output_schema["$ref"], "not-a-ref"
         )
         self.assertEqual(task.metadata["$ref"]["any"], "data")
+
+
+class SerializationErrorTests(unittest.TestCase):
+    def test_canonical_json_wraps_dumps_failure(self):
+        # Детерминированная проверка обёртки независимо от лимита int->str.
+        with mock.patch(
+            "harness.contracts.json.dumps", side_effect=ValueError
+        ):
+            with self.assertRaises(ContractError) as ctx:
+                canonical_json({"x": 1})
+        self.assertEqual(ctx.exception.code, "serialization_failed")
+
+    @unittest.skipUnless(
+        hasattr(sys, "get_int_max_str_digits")
+        and 0 < sys.get_int_max_str_digits() < 4501,
+        "глобальный лимит Python на длину int-строки недоступен или отключён",
+    )
+    def test_large_int_serialization_fails_with_typed_error(self):
+        limit_before = sys.get_int_max_str_digits()
+        with self.assertRaises(ContractError) as ctx:
+            canonical_json(freeze(10**4500))
+        self.assertEqual(ctx.exception.code, "serialization_failed")
+        with self.assertRaises(ContractError) as ctx:
+            canonical_json({"x": [10**4500]})
+        self.assertEqual(ctx.exception.code, "serialization_failed")
+        self.assertEqual(sys.get_int_max_str_digits(), limit_before)
+
+    def test_regular_values_still_serialize(self):
+        self.assertEqual(
+            canonical_json(
+                {
+                    "z": None,
+                    "a": [1, 2.5, "строка", None, True],
+                    "nested": {"b": {"c": [0]}},
+                }
+            ),
+            '{"a":[1,2.5,"строка",null,true],"nested":{"b":{"c":[0]}},"z":null}',
+        )
 
 
 if __name__ == "__main__":
